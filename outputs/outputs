@@ -1,0 +1,6 @@
+import csv
+
+with open("outputs/results.csv", "w", newline="") as f:
+    writer = csv.writer(f)
+    writer.writerow(["story_id", "prediction", "rationale"])
+    writer.writerow([1, 0, "Backstory contradicts later voluntary leadership behavior"])
